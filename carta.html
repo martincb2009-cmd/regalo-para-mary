@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi persona favorita</title>
+    <style>
+        body {
+            background-color: #fdf0d5; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Georgia', serif;
+        }
+
+        .envelope {
+            width: 90%;
+            max-width: 600px;
+            background: #fffdf5;
+            padding: 50px;
+            border-radius: 5px;
+            box-shadow: 10px 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            border: 1px solid #e0d5c1;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+     
+        .envelope::before {
+            content: "";
+            position: absolute;
+            top: 10px; left: 10px; right: 10px; bottom: 10px;
+            border: 1px solid #d63384;
+            opacity: 0.2;
+            pointer-events: none;
+        }
+
+        h2 {
+            color: #d63384;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .mensaje {
+            color: #444;
+            line-height: 1.8;
+            font-size: 1.1em;
+            text-align: justify;
+            white-space: pre-wrap; 
+        }
+.foto-unica-contenedor {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.foto-unica {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 8px;
+  
+    border: 8px solid white; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transform: rotate(-2deg); 
+    transition: transform 0.3s;
+}
+
+.foto-unica:hover {
+    transform: rotate(0deg) scale(1.02); 
+}
+        .firma {
+            margin-top: 40px;
+            text-align: right;
+            font-weight: bold;
+            color: #d63384;
+        }
+
+        .decoracion {
+            text-align: center;
+            font-size: 25px;
+            margin-top: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="envelope">
+        <h2>Mi niña hermosaa</h2>
+        
+        <div class="mensaje">
+        Amorr, felices 6 mesesssss, estos últimos 6 meses para mí han sido maravillosos a tu lado, eres una mujer tan maravillosa y hermosa, capaz de todo, te amo con toda mi alma, y me encantaría estar contigo por el resto de mi vida, que nunca me falte tu caricia, tu amor, tu belleza, ser parte de tu crecimiento, estar en las buenas y en las malas, verte triunfar en lo que te propongas y estar para ti en los momentos de dificultad, capaz no como un psicólogo, porque no es mi punto fuerte, pero si para darte soluciones para que puedas salir hacia delante. Recuerdo muy bien ese día luego del gym que salíamos a comer un helado y yo te dije lo que sentía, aún peleando con la ansiedad de saber si debía decírtelo o no, pasando eso, te lo dije, y tú me correspondiste, el hecho de que tal vez te fueras y que estuviese lejos de mi me preocupaba, pero eso no me detuvo a quererte y estar contigo, quizás no soy el mejor hombre del mundo, ni el mejor novio, pero si soy novio de la mejor mujer del mundo, la cascarrabias más hermosa y más graciosa de este mundo jiji, disfruto cada momento contigo porque para mí eres mi escape, no puedo creer que ya hayan pasado ya 6 meses de que te haya pedido ser mi novia de la manera más ordinaria posible JAJAJAJAJA, pero no me arrepiento,(se que te debo tu declaracion mejor hecha, pero todavía no tengo suficiente dinero para hacerte lo que te mereces 😞, pero eso va, no te puedo decir cuando pero va jiji). Te amo reina hermosa, aunque no te demuestre mi amor en cartas físicas, está es mi forma de demostrarte lo, espero te guste, muack.
+
+
+        </div>
+<div class="foto-unica-contenedor">
+    <img src="RM3.jpeg" alt="Fotito nuestra" class="foto-unica">
+</div>
+        <div class="firma">
+            Con todo el amor de mi alma, <br>
+            Tu amorcito 
+        </div>
+
+        <div class="decoracion">🌸✨🌷</div>
+    </div>
+
+</body>
+</html>

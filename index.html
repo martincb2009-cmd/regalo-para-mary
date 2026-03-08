@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un mensaje especial para ti</title>
+    <style>
+       
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #ffeef2; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+        }
+
+        h1 { color: #d63384; }
+        p { color: #555; margin-bottom: 30px; }
+
+      
+        .photo-gallery {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .photo-gallery img {
+            width: 45%;
+            height: 150px; 
+            object-fit: cover; 
+            border-radius: 15px;
+            border: 3px solid #ffeef2;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 { color: #d63384; margin-top: 0; }
+        p { color: #555; margin-bottom: 30px; }
+
+        .btn-carta {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.3s, background-color 0.3s;
+            display: inline-block;
+        }
+
+        .btn-carta:hover {
+            background-color: #c9184a;
+            transform: scale(1.1);
+        }
+
+        .corazon {
+            color: #ff4d6d;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+        <div class="photo-gallery">
+            <img src="RM1.jpeg" alt="Fotito tuya">
+            <img src="RM2.jpeg" alt="Fotito tuya">
+        </div>
+    <div class="container">
+        <div class="corazon">❤️</div>
+        <h1>Hola, mi amorcitooo</h1>
+        <p>Te hice esto con mucho amor, hundele al botoncito para que leas la carta que te hice con mucho cariño😘🤗</p>
+        
+        <a href="carta.html" class="btn-carta">Abrir la carta 💌</a>
+    </div>
+
+</body>
+</html>
